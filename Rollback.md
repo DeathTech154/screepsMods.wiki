@@ -5,10 +5,15 @@ It has the following features:
 -Manual backups
 -Rollback to a previous state.
 
+## Caveats
+Currently the system can only select a target database for rollback once.
+Afterwards any further executions of the restore command will only restore the same file over an over again.
+This behaviour will not stop regardless of corrupting or removing the loaded database file.
+The only way to select a different target is to restart the server or the cli interface.
+
 IT has several commands to execute.
 
-## Backup
--backup(string foldername)
+## backup(string foldername)
 This command manually backs up the game progress to the named folder.
 
 ## startauto()
