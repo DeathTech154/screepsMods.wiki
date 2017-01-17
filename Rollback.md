@@ -1,9 +1,9 @@
 Rollback+ is an automated database backup system released here on github for the game "Screeps".
 
 It has the following features:
--Automated backups on a preset time basis.
--Manual backups
--Rollback to a previous state.
+* -Automated backups on a preset time basis.
+* -Manual backups
+* -Rollback to a previous state.
 
 ## Caveats
 ### 1
