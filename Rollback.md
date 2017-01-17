@@ -6,10 +6,14 @@ It has the following features:
 -Rollback to a previous state.
 
 ## Caveats
+### 1
 Currently the system can only select a target database for rollback once.
 Afterwards any further executions of the restore command will only restore the same file over an over again.
 This behaviour will not stop regardless of corrupting or removing the loaded database file.
 The only way to select a different target is to restart the server or the cli interface.
+
+### 2
+Because the current released version is a test version full zone detection is not yet build in so the mod demands to be at least in one subdirectory. Mainly it assumes to be in a folder called "mods".
 
 IT has several commands to execute.
 
