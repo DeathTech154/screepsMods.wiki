@@ -15,13 +15,13 @@ The only way to select a different target is to restart the server or the cli in
 ### 2
 Because the current released version is a test version full zone detection is not yet build in so the mod demands to be at least in one subdirectory. Mainly it assumes to be in a folder called "mods".
 
-IT has several commands to execute.
+## Commands
 
-## backup(string foldername)
+### backup(string foldername)
 This command manually backs up the game progress to the named folder.
 
-## startauto()
+### startauto()
 This command manually initiates the backup system in case you did not activate it in config.
 
-## restore(string foldername)
+### restore(string foldername)
 This command restores the server to a previous state by finding the backup by foldername and then loading that in.
