@@ -7,10 +7,10 @@ It has the following features:
 
 ## Caveats
 ### 1
-Currently the system can only select a target database for rollback once.
-Afterwards any further executions of the restore command will only restore the same file over an over again.
-This behaviour will not stop regardless of corrupting or removing the loaded database file.
-The only way to select a different target is to restart the server or the cli interface.
+Currently the system can only select a target database for rollback once.<br>
+Afterwards any further executions of the restore command will only restore the same file over an over again.<br>
+This behaviour will not stop regardless of corrupting or removing the loaded database file.<br>
+The only way to select a different target is to restart the server or the cli interface.<br>
 
 ### 2
 Because the current released version is a test version full zone detection is not yet build in so the mod demands to be at least in one subdirectory. Mainly it assumes to be in a folder called "mods".
@@ -27,16 +27,16 @@ This command manually initiates the backup system in case you did not activate i
 This command restores the server to a previous state by finding the backup by foldername and then loading that in.
 
 ### format(string foldernamedformat)
-A test command to pre-test formatting.
-Following can be used to format the name:
-Any strings you want to add.
-%D = day   
-%m = minute
-%M = month 
-%s = second
-%Y = year  
-%b = unique_backup_number*
-%h = hour  
-%t = time since Jan 1 1970
-%u = unix timestamp (%t in seconds)
-example: ServerA-%Y-%M-%D-%h-%m-%s-%t -> ServerA-2017-18-3-21-58-26-1484776706179
+A test command to pre-test formatting.<br>
+Following can be used to format the name:<br>
+Any strings you want to add.<br>
+%D = day<br>
+%m = minute<br>
+%M = month <br>
+%s = second<br>
+%Y = year  <br>
+%b = unique_backup_number*<br>
+%h = hour  <br>
+%t = time since Jan 1 1970<br>
+%u = unix timestamp (%t in seconds)<br>
+example: ServerA-%Y-%M-%D-%h-%m-%s-%t -> ServerA-2017-18-3-21-58-26-1484776706179<br>
