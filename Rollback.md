@@ -25,3 +25,18 @@ This command manually initiates the backup system in case you did not activate i
 
 ### restore(string foldername)
 This command restores the server to a previous state by finding the backup by foldername and then loading that in.
+
+### format(string foldernamedformat)
+A test command to pre-test formatting.
+Following can be used to format the name:
+Any strings you want to add.
+%D = day   
+%m = minute
+%M = month 
+%s = second
+%Y = year  
+%b = unique_backup_number*
+%h = hour  
+%t = time since Jan 1 1970
+%u = unix timestamp (%t in seconds)
+example: ServerA-%Y-%M-%D-%h-%m-%s-%t -> ServerA-2017-18-3-21-58-26-1484776706179
