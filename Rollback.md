@@ -35,7 +35,6 @@ Any strings you want to add.<br>
 %M = month <br>
 %s = second<br>
 %Y = year  <br>
-%b = unique_backup_number*<br>
 %h = hour  <br>
 %t = time since Jan 1 1970<br>
 %u = unix timestamp (%t in seconds)<br>
