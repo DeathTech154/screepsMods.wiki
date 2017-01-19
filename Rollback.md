@@ -6,17 +6,17 @@ It has the following features:
 * -Rollback to a previous state.
 
 ## Configuration
-- enableAutoBackup = 1
-Controls if the system automatically starts auto backup chronjob
-- enableAutoStart = 1
-Controls if the game automatically restarts after a rollback.
-- backup_type = "time"
-Controls if backups should be done based on a real time interval or in-game tick. (Currenly only time works)
-- backup_frequency = 600
-Controls frequency of backups in seconds or ticks (ticks don't work atm)
-- backup_format = "%u-%Y-%M-%D-%h-%m-%s"
-Controls backup output format, for format explanations see command format() below
-- TBRBA = 5000
+- enableAutoBackup = 1<br>
+Controls if the system automatically starts auto backup chronjob<br>
+- enableAutoStart = 1<br>
+Controls if the game automatically restarts after a rollback.<br>
+- backup_type = "time"<br>
+Controls if backups should be done based on a real time interval or in-game tick. (Currenly only time works)<br>
+- backup_frequency = 600<br>
+Controls frequency of backups in seconds or ticks (ticks don't work atm)<br>
+- backup_format = "%u-%Y-%M-%D-%h-%m-%s"<br>
+Controls backup output format, for format explanations see command format() below<br>
+- TBRBA = 5000<br>
 Time to delay between actions for rollback and backup.<br>
 Increase number if a big database is present.<br>
 
