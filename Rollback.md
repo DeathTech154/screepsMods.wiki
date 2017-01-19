@@ -7,12 +7,18 @@ It has the following features:
 
 ## Configuration
 - enableAutoBackup = 1
+Controls if the system automatically starts auto backup chronjob
 - enableAutoStart = 1
+Controls if the game automatically restarts after a rollback.
 - backup_type = "time"
-- backup_frequency = 60
+Controls if backups should be done based on a real time interval or in-game tick. (Currenly only time works)
+- backup_frequency = 600
+Controls frequency of backups in seconds or ticks (ticks don't work atm)
 - backup_format = "%u-%Y-%M-%D-%h-%m-%s"
-- blocktimer = 10000
+Controls backup output format, for format explanations see command format() below
 - TBRBA = 5000
+Time to delay between actions for rollback and backup.<br>
+Increase number if a big database is present.<br>
 
 ## Caveats
 ### 1
