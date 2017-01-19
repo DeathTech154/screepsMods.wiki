@@ -5,6 +5,15 @@ It has the following features:
 * -Manual backups
 * -Rollback to a previous state.
 
+## Configuration
+- enableAutoBackup = 1
+- enableAutoStart = 1
+- backup_type = "time"
+- backup_frequency = 60
+- backup_format = "%u-%Y-%M-%D-%h-%m-%s"
+- blocktimer = 10000
+- TBRBA = 5000
+
 ## Caveats
 ### 1
 Currently the system can only select a target database for rollback once.<br>
